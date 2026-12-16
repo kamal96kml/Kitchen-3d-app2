@@ -28,7 +28,7 @@ jobs:
 
       - name: Build APK with Gradle
         run: |
-          cd src
+        
           chmod +x gradlew
           ./gradlew assembleDebug
 
